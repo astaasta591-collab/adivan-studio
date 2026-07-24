@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adivan Studio | Luxury Interior Design & Architecture, London</title>
+<meta name="description" content="Adivan Studio is a London-based luxury interior design and architecture practice crafting timeless, bespoke interiors for residential, commercial and hospitality spaces.">
+<meta name="keywords" content="luxury interior design London, bespoke interiors, interior architecture, residential design, hospitality design, Adivan Studio">
+<meta name="author" content="Adivan Studio">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Adivan Studio | Crafting Timeless Luxury Interiors">
+<meta property="og:description" content="A London-based luxury interior design and architecture studio creating extraordinary spaces for extraordinary living.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+
+<!-- Favicon (inline SVG monogram) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121212'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23C6A46C' font-family='Georgia,serif'%3EA%3C/text%3E%3C/svg%3E">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+<!-- Swiper -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<!-- GLightbox -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+<!-- Local stylesheets -->
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<!-- =============================================
+     CUSTOM CURSOR
+============================================== -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- =============================================
+     SCROLL PROGRESS BAR
+============================================== -->
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+<!-- =============================================
+     1. LOADING SCREEN
+============================================== -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <svg class="loader-mark" viewBox="0 0 200 200" width="120" height="120" aria-hidden="true">
+      <circle class="loader-ring" cx="100" cy="100" r="86" />
+      <text x="100" y="122" text-anchor="middle" class="loader-letter">A</text>
+    </svg>
+    <p class="loader-name">ADIVAN <span>STUDIO</span></p>
+    <p class="loader-tagline">Crafting Timeless Luxury Interiors</p>
+  </div>
+  <div class="loader-curtain loader-curtain-left"></div>
+  <div class="loader-curtain loader-curtain-right"></div>
+</div>
+
+<!-- =============================================
+     2. NAVIGATION
+============================================== -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo" aria-label="Adivan Studio — Home">
+      <span class="nav-logo-mark">A</span>
+      <span class="nav-logo-text">ADIVAN <em>STUDIO</em></span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#transformations" class="nav-link">Projects</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-outline nav-cta">Book Consultation</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- =============================================
+     3. HERO
+============================================== -->
+<section class="hero" id="home">
+  <div class="hero-bg" id="heroBg">
+    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=2000&q=80" alt="Sunlit luxury living space with sculptural furniture, designed by Adivan Studio London" loading="eager">
+    <div class="hero-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow" data-aos="fade-up">No. 01 — Adivan Studio, London</p>
+    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="150">
+      Designing Extraordinary Spaces <span>for Extraordinary Living</span>
+    </h1>
+    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+      We create luxurious interiors that blend timeless elegance with modern functionality —
+      for the homes, hotels and headquarters of those who refuse the ordinary.
+    </p>
+    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="450">
+      <a href="#portfolio" class="btn btn-gold ripple">Explore Projects</a>
+      <a href="#contact" class="btn btn-ghost ripple">Book Consultation</a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <span class="scroll-line"></span>
+    <span class="scroll-word">Scroll</span>
+  </div>
+</section>
+
+<!-- =============================================
+     4. STATISTICS
+============================================== -->
+<section class="stats-section">
+  <div class="container stats-grid">
+    <div class="stat-item" data-aos="fade-up" data-aos-delay="0">
+      <h3 class="stat-number" data-count="250" data-suffix="+">0</h3>
+      <p class="stat-label">Projects Completed</p>
+    </div>
+    <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+      <h3 class="stat-number" data-count="15" data-suffix="+">0</h3>
+      <p class="stat-label">Years of Experience</p>
+    </div>
+    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+      <h3 class="stat-number" data-count="98" data-suffix="%">0</h3>
+      <p class="stat-label">Client Satisfaction</p>
+    </div>
+    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+      <h3 class="stat-number" data-count="12" data-suffix="">0</h3>
+      <p class="stat-label">Industry Awards</p>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     5. ABOUT
+============================================== -->
+<section class="about-section" id="about">
+  <div class="container about-grid">
+    <div class="about-image" data-aos="fade-right">
+      <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1400&q=80" alt="Adivan Studio designer reviewing a bespoke interior concept in London studio" loading="lazy">
+      <div class="about-image-caption">
+        <span>Est. 2010</span>
+        <span>London, UK</span>
+      </div>
+    </div>
+
+    <div class="about-content" data-aos="fade-left">
+      <p class="eyebrow">No. 02 — About the Studio</p>
+      <h2 class="section-title">Where Architecture Meets <span>Emotion</span></h2>
+      <p class="about-lead">
+        Adivan Studio is a London-based collective of interior architects and designers devoted to a single idea:
+        that a space should feel as considered as it looks. For over fifteen years we have shaped homes, hotels
+        and workplaces around the people who live and work within them.
+      </p>
+
+      <div class="about-columns">
+        <div class="about-col">
+          <h4>Our Mission</h4>
+          <p>To craft interiors of uncompromising quality — where material, light and proportion are balanced
+             into spaces that feel inevitable, never accidental.</p>
+        </div>
+        <div class="about-col">
+          <h4>Our Vision</h4>
+          <p>To be the studio our clients' grandchildren still admire — designing not for a season, but for
+             generations.</p>
+        </div>
+      </div>
+
+      <a href="#services" class="btn btn-dark ripple">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     6. SERVICES
+============================================== -->
+<section class="services-section" id="services">
+  <div class="container">
+    <p class="eyebrow center">No. 03 — What We Do</p>
+    <h2 class="section-title center" data-aos="fade-up">A Complete Design <span>Practice</span></h2>
+    <p class="section-subtitle center" data-aos="fade-up">
+      From first sketch to final furnishing, every discipline under one roof.
+    </p>
+
+    <div class="services-grid">
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M6 22 24 8l18 14M10 20v18h28V20" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M19 38v-9h10v9" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Residential</h3>
+        <p>Bespoke homes and private residences designed around how you truly live.</p>
+        <span class="service-index">01</span>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="6" width="28" height="36" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M16 14h4M16 22h4M16 30h4M28 14h4M28 22h4M28 30h4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Commercial</h3>
+        <p>Offices and headquarters that express brand identity through spatial design.</p>
+        <span class="service-index">02</span>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M8 40V18l16-12 16 12v22" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M18 40V26h12v14" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Hospitality</h3>
+        <p>Hotels and restaurants engineered to create an unforgettable guest experience.</p>
+        <span class="service-index">03</span>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M8 30 20 18l6 6 14-14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M8 40h32" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Renovation</h3>
+        <p>Sensitive transformation of period and existing properties into modern luxury.</p>
+        <span class="service-index">04</span>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="10" width="36" height="24" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M6 34l10-10 8 6 10-12 8 16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>3D Visualization</h3>
+        <p>Photorealistic renders that let you experience a space before it's built.</p>
+        <span class="service-index">05</span>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M10 32V16a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M10 32h10M28 32V20a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12M28 32h10M8 38h32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Furniture Selection</h3>
+        <p>Curated furnishings and objets sourced from ateliers across the world.</p>
+        <span class="service-index">06</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     7. FEATURED PROJECTS / PORTFOLIO
+============================================== -->
+<section class="portfolio-section" id="portfolio">
+  <div class="container">
+    <p class="eyebrow center">No. 04 — Selected Work</p>
+    <h2 class="section-title center" data-aos="fade-up">Featured <span>Projects</span></h2>
+    <p class="section-subtitle center" data-aos="fade-up">A glimpse into spaces we've had the privilege to shape.</p>
+  </div>
+
+  <div class="portfolio-grid">
+
+    <article class="portfolio-item large" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1600&q=80" alt="Modern Villa interior project by Adivan Studio, Surrey" loading="lazy">
+      <div class="portfolio-overlay">
+        <span class="portfolio-category">Residential</span>
+        <h3>Modern Villa</h3>
+        <span class="portfolio-location">Surrey, England</span>
+        <a href="#contact" class="btn btn-outline-light ripple">View Project</a>
+      </div>
+    </article>
+
+    <article class="portfolio-item" data-aos="fade-up" data-aos-delay="100">
+      <img src="https://images.unsplash.com/photo-1560185007-5f0bb1866cab?auto=format&fit=crop&w=1200&q=80" alt="Luxury Apartment interior project by Adivan Studio, Mayfair London" loading="lazy">
+      <div class="portfolio-overlay">
+        <span class="portfolio-category">Residential</span>
+        <h3>Luxury Apartment</h3>
+        <span class="portfolio-location">Mayfair, London</span>
+        <a href="#contact" class="btn btn-outline-light ripple">View Project</a>
+      </div>
+    </article>
+
+    <article class="portfolio-item" data-aos="fade-up" data-aos-delay="200">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="Corporate Office interior project by Adivan Studio, Canary Wharf London" loading="lazy">
+      <div class="portfolio-overlay">
+        <span class="portfolio-category">Commercial</span>
+        <h3>Corporate Office</h3>
+        <span class="portfolio-location">Canary Wharf, London</span>
+        <a href="#contact" class="btn btn-outline-light ripple">View Project</a>
+      </div>
+    </article>
+
+    <article class="portfolio-item large" data-aos="fade-up" data-aos-delay="300">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=80" alt="Restaurant interior project by Adivan Studio, Soho London" loading="lazy">
+      <div class="portfolio-overlay">
+        <span class="portfolio-category">Hospitality</span>
+        <h3>Restaurant</h3>
+        <span class="portfolio-location">Soho, London</span>
+        <a href="#contact" class="btn btn-outline-light ripple">View Project</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- =============================================
+     8. BEFORE & AFTER
+============================================== -->
+<section class="transform-section" id="transformations">
+  <div class="container">
+    <p class="eyebrow center">No. 05 — The Transformation</p>
+    <h2 class="section-title center" data-aos="fade-up">Before <span>&amp; After</span></h2>
+    <p class="section-subtitle center" data-aos="fade-up">Drag the divider to see the Adivan difference.</p>
+
+    <div class="ba-slider" id="baSlider" data-aos="zoom-in">
+      <div class="ba-image ba-before">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1600&q=80" alt="Living room before Adivan Studio renovation" loading="lazy">
+        <span class="ba-tag ba-tag-before">Before</span>
+      </div>
+      <div class="ba-image ba-after" id="baAfter">
+        <img src="https://images.unsplash.com/photo-1615529162924-f8605388461d?auto=format&fit=crop&w=1600&q=80" alt="Living room after Adivan Studio renovation" loading="lazy">
+        <span class="ba-tag ba-tag-after">After</span>
+      </div>
+      <div class="ba-handle" id="baHandle">
+        <span class="ba-handle-line"></span>
+        <span class="ba-handle-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     9. DESIGN PROCESS
+============================================== -->
+<section class="process-section">
+  <div class="container">
+    <p class="eyebrow center">No. 06 — How We Work</p>
+    <h2 class="section-title center" data-aos="fade-up">The Design <span>Process</span></h2>
+    <p class="section-subtitle center" data-aos="fade-up">Five deliberate stages, refined over fifteen years of practice.</p>
+
+    <div class="process-timeline">
+      <div class="process-track"><span class="process-track-fill" id="processFill"></span></div>
+
+      <div class="process-step" data-aos="fade-up" data-aos-delay="0">
+        <span class="process-number">01</span>
+        <h4>Consultation</h4>
+        <p>We listen first — understanding your life, your taste and how you want a space to feel.</p>
+      </div>
+      <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+        <span class="process-number">02</span>
+        <h4>Planning</h4>
+        <p>Spatial layouts, budgets and timelines are mapped into a clear, considered brief.</p>
+      </div>
+      <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+        <span class="process-number">03</span>
+        <h4>Concept</h4>
+        <p>Mood boards, material palettes and 3D visualizations bring the vision to life.</p>
+      </div>
+      <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+        <span class="process-number">04</span>
+        <h4>Execution</h4>
+        <p>Our team manages every contractor, artisan and delivery to the smallest detail.</p>
+      </div>
+      <div class="process-step" data-aos="fade-up" data-aos-delay="400">
+        <span class="process-number">05</span>
+        <h4>Completion</h4>
+        <p>A final walkthrough and styling reveal — your space, realised in full.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     10. TESTIMONIALS
+============================================== -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <p class="eyebrow center">No. 07 — Client Words</p>
+    <h2 class="section-title center" data-aos="fade-up">What Our Clients <span>Say</span></h2>
+  </div>
+
+  <div class="swiper testimonial-swiper" data-aos="fade-up">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Adivan Studio transformed our Kensington townhouse into something beyond what we imagined. Every
+        material, every joint, every light switch was considered. It no longer feels like a house — it feels
+        like home."</p>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Portrait of Adivan Studio client, Kensington townhouse project" loading="lazy">
+          <div><h5>Charlotte Whitfield</h5><span>Kensington, London</span></div>
+        </div>
+      </div>
+
+      <div class="swiper-slide testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"We hired Adivan for our restaurant fit-out and they delivered a room that photographs as beautifully
+        as it functions for service. Bookings rose the week we reopened."</p>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=80" alt="Portrait of Adivan Studio client, restaurant project owner" loading="lazy">
+          <div><h5>Marcus Reid</h5><span>Founder, Soho Kitchen</span></div>
+        </div>
+      </div>
+
+      <div class="swiper-slide testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Professional, precise and endlessly patient with our indecision. The finished penthouse is quite
+        simply the best room I have ever stood in."</p>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1607346256330-dee7af15f7c5?auto=format&fit=crop&w=200&q=80" alt="Portrait of Adivan Studio client, penthouse project" loading="lazy">
+          <div><h5>Priya Anand</h5><span>Mayfair, London</span></div>
+        </div>
+      </div>
+
+      <div class="swiper-slide testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"They managed our office relocation end to end — design, contractors, furniture — with a calm
+        confidence that made a stressful move feel effortless."</p>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Portrait of Adivan Studio client, corporate office project" loading="lazy">
+          <div><h5>James Okafor</h5><span>COO, Vantage Partners</span></div>
+        </div>
+      </div>
+
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+<!-- =============================================
+     11. TEAM
+============================================== -->
+<section class="team-section">
+  <div class="container">
+    <p class="eyebrow center">No. 08 — The Founders</p>
+    <h2 class="section-title center" data-aos="fade-up">Meet the <span>Studio</span></h2>
+
+    <div class="team-grid">
+      <div class="team-card" data-aos="fade-right">
+        <div class="team-image">
+          <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=800&q=80" alt="Adithyan K., Founder and Principal Designer at Adivan Studio" loading="lazy">
+        </div>
+        <h3>Adithyan K.</h3>
+        <span class="team-role">Founder &amp; Principal Designer</span>
+        <p>With over fifteen years shaping interiors across London and the Home Counties, Adithyan leads every
+        project's creative direction — from first concept to final styling.</p>
+        <div class="team-social">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+
+      <div class="team-card" data-aos="fade-left">
+        <div class="team-image">
+          <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=800&q=80" alt="Irfan, Co-Founder and Creative Director at Adivan Studio" loading="lazy">
+        </div>
+        <h3>Irfan</h3>
+        <span class="team-role">Co-Founder &amp; Creative Director</span>
+        <p>Irfan oversees material sourcing and craftsmanship, working directly with artisans and ateliers to
+        ensure every finish meets the studio's exacting standard.</p>
+        <div class="team-social">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     12. BLOG
+============================================== -->
+<section class="blog-section" id="blog">
+  <div class="container">
+    <p class="eyebrow center">No. 09 — Journal</p>
+    <h2 class="section-title center" data-aos="fade-up">From the <span>Journal</span></h2>
+
+    <div class="blog-grid">
+      <article class="blog-card" data-aos="fade-up">
+        <div class="blog-image"><img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=900&q=80" alt="Article on choosing a luxury interior colour palette" loading="lazy"></div>
+        <div class="blog-body">
+          <span class="blog-meta">Design Notes — 12 June 2026</span>
+          <h3>Choosing a Palette That Ages Like Fine Wood</h3>
+          <p>Why the most enduring interiors are built on restraint, not trend — and how to choose colours
+          that improve with age.</p>
+          <a href="#" class="blog-link">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="blog-image"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80" alt="Article on lighting design in luxury homes" loading="lazy"></div>
+        <div class="blog-body">
+          <span class="blog-meta">Craft — 28 May 2026</span>
+          <h3>The Quiet Art of Layered Lighting</h3>
+          <p>A look at how our studio approaches lighting design — treating it as architecture, not
+          afterthought.</p>
+          <a href="#" class="blog-link">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="blog-image"><img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=900&q=80" alt="Article on renovating period London properties" loading="lazy"></div>
+        <div class="blog-body">
+          <span class="blog-meta">Renovation — 4 May 2026</span>
+          <h3>Renovating a Period Property Without Losing Its Soul</h3>
+          <p>Balancing Georgian and Victorian character with the demands of modern luxury living.</p>
+          <a href="#" class="blog-link">Read Article →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     13. FAQ
+============================================== -->
+<section class="faq-section">
+  <div class="container faq-container">
+    <div class="faq-intro" data-aos="fade-right">
+      <p class="eyebrow">No. 10 — Questions</p>
+      <h2 class="section-title">Frequently <span>Asked</span></h2>
+      <p class="section-subtitle">Everything you need to know before your first consultation.</p>
+    </div>
+
+    <div class="faq-list" data-aos="fade-left">
+      <div class="faq-item active">
+        <button class="faq-question">
+          <span>How long does a typical project take?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>A single room refresh can take 8–10 weeks; a full residential renovation typically runs
+          6–12 months depending on scope and any structural works required.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do you work outside of London?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. While our studio is based in London, we regularly take on projects across the UK and
+          selected international commissions.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>What is included in the initial consultation?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>A site visit or video consultation, a discussion of your brief and budget, and a follow-up
+          proposal outlining scope, timeline and estimated investment.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do you source furniture and décor, or only design?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Both. Our procurement team sources furniture, lighting and art directly from ateliers and
+          showrooms in the UK and Europe, and manages full delivery and installation.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>How is pricing structured?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>We charge a design fee based on project scope, with furnishings and contractor costs quoted
+          separately and transparently at each stage.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     14. CONTACT
+============================================== -->
+<section class="contact-section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info" data-aos="fade-right">
+      <p class="eyebrow">No. 11 — Get in Touch</p>
+      <h2 class="section-title">Begin Your <span>Project</span></h2>
+      <p class="section-subtitle">Tell us about your space — we reply within one working day.</p>
+
+      <ul class="contact-details">
+        <li><strong>Studio</strong><span>14 Belgrave Mews, Belgravia, London SW1X 8QY</span></li>
+        <li><strong>Phone</strong><span>+44 20 7946 0192</span></li>
+        <li><strong>Email</strong><span>studio@adivanstudio.co.uk</span></li>
+        <li><strong>Hours</strong><span>Mon – Fri, 9:00 – 18:00 GMT</span></li>
+      </ul>
+
+      <div class="contact-map">
+        <iframe title="Adivan Studio location map, London" src="https://www.google.com/maps?q=Belgravia,London&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <form class="contact-form" data-aos="fade-left" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fName">Full Name</label>
+          <input type="text" id="fName" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="fEmail">Email Address</label>
+          <input type="email" id="fEmail" name="email" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fPhone">Phone</label>
+          <input type="tel" id="fPhone" name="phone">
+        </div>
+        <div class="form-group">
+          <label for="fService">Service</label>
+          <select id="fService" name="service">
+            <option>Residential</option>
+            <option>Commercial</option>
+            <option>Hospitality</option>
+            <option>Renovation</option>
+            <option>3D Visualization</option>
+            <option>Furniture Selection</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="fMessage">Tell us about your project</label>
+        <textarea id="fMessage" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-gold ripple full-width">Send Enquiry</button>
+      <p class="form-success" id="formSuccess" role="status" aria-live="polite">Thank you — your enquiry has been received. Our studio will be in touch shortly.</p>
+    </form>
+  </div>
+</section>
+
+<!-- =============================================
+     15. NEWSLETTER
+============================================== -->
+<section class="newsletter-section">
+  <div class="container newsletter-inner" data-aos="zoom-in">
+    <h2>Join the <span>Adivan</span> List</h2>
+    <p>Interior insights, new projects and studio news — delivered rarely, and only when worth reading.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" placeholder="Your email address" required aria-label="Email address">
+      <button type="submit" class="btn btn-gold ripple">Subscribe</button>
+    </form>
+    <p class="form-success" id="newsletterSuccess" role="status" aria-live="polite">You're on the list — thank you for subscribing.</p>
+  </div>
+</section>
+
+<!-- =============================================
+     16. FOOTER
+============================================== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="nav-logo">
+        <span class="nav-logo-mark">A</span>
+        <span class="nav-logo-text">ADIVAN <em>STUDIO</em></span>
+      </a>
+      <p>Crafting Timeless Luxury Interiors from our studio in Belgravia, London.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Pinterest">Pinterest</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Residential</a></li>
+        <li><a href="#services">Commercial</a></li>
+        <li><a href="#services">Hospitality</a></li>
+        <li><a href="#services">Renovation</a></li>
+        <li><a href="#services">3D Visualization</a></li>
+        <li><a href="#services">Furniture Selection</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Studio</h5>
+      <ul>
+        <li>14 Belgrave Mews</li>
+        <li>Belgravia, London SW1X 8QY</li>
+        <li>+44 20 7946 0192</li>
+        <li>studio@adivanstudio.co.uk</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Adivan Studio. All rights reserved.</p>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<!-- =============================================
+     SCRIPTS
+============================================== -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

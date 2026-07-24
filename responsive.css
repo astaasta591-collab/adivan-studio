@@ -1,0 +1,121 @@
+/* ==========================================================================
+   ADIVAN STUDIO — RESPONSIVE STYLESHEET
+   Breakpoints: 1200 / 992 / 768 / 480
+   ========================================================================== */
+
+/* ---------- Large desktops / laptops ---------- */
+@media (max-width:1200px){
+  :root{ --container: 1080px; }
+  .hero-title{ font-size:clamp(2.4rem,5.4vw,4.4rem); }
+}
+
+/* ---------- Tablets (≤992px) ---------- */
+@media (max-width:992px){
+  .nav-menu{ display:none; }
+  .nav-toggle{ display:flex; }
+  .nav-cta{ display:none; }
+
+  .nav-menu.open{
+    display:flex; position:fixed; inset:0; top:0; left:0; width:100%;
+    height:100vh;
+    height:calc(var(--vh, 1vh) * 100);
+    height:100svh;
+    background:var(--c-black); flex-direction:column; align-items:center; justify-content:center;
+    z-index:850; overflow-y:auto;
+  }
+  .nav-menu.open ul{ flex-direction:column; gap:28px; text-align:center; }
+  .nav-menu.open .nav-link{ font-size:1.4rem; font-family:var(--f-head); }
+
+  .about-grid, .team-grid, .contact-grid, .faq-container{ grid-template-columns:1fr; gap:50px; }
+  .about-image img{ height:420px; }
+  .about-image-caption{ left:0; }
+
+  .stats-grid{ grid-template-columns:repeat(2,1fr); gap:50px; }
+  .services-grid{ grid-template-columns:repeat(2,1fr); }
+  .blog-grid{ grid-template-columns:repeat(2,1fr); }
+
+  .portfolio-grid{ grid-template-columns:repeat(2,1fr); }
+  .portfolio-item.large{ grid-column:span 2; }
+
+  .process-timeline{ grid-template-columns:repeat(2,1fr); gap:60px 24px; }
+  .process-track{ display:none; }
+  .process-number{ top:0; margin-bottom:14px; }
+  .process-step h4{ margin-top:0; }
+
+  .team-image img{ height:380px; }
+}
+
+/* ---------- Small tablets / large phones (≤768px) ---------- */
+@media (max-width:768px){
+  .container, .nav-container, .portfolio-grid, .footer-bottom{ padding-left:22px; padding-right:22px; }
+
+  .hero{ min-height:560px; }
+  .hero-subtitle{ font-size:1rem; }
+  .hero-buttons{ flex-direction:column; align-items:flex-start; }
+  .hero-buttons .btn{ width:100%; justify-content:center; }
+
+  .section-title{ font-size:clamp(1.9rem,7vw,2.6rem); }
+
+  .stats-grid{ grid-template-columns:repeat(2,1fr); gap:36px; }
+
+  .about-section, .services-section, .portfolio-section, .transform-section,
+  .process-section, .testimonials-section, .team-section, .blog-section,
+  .faq-section, .contact-section{ padding:90px 0; }
+
+  .services-grid{ grid-template-columns:1fr; }
+  .about-columns{ grid-template-columns:1fr; }
+
+  .portfolio-grid{ grid-template-columns:1fr; grid-auto-rows:300px; }
+  .portfolio-item.large{ grid-column:span 1; }
+
+  .blog-grid{ grid-template-columns:1fr; }
+  .team-grid{ grid-template-columns:1fr; }
+  .team-image img{ height:340px; }
+
+  .process-timeline{ grid-template-columns:1fr; gap:40px; }
+
+  .contact-form{ padding:32px; }
+  .form-row{ grid-template-columns:1fr; gap:0; }
+
+  .footer-grid{ grid-template-columns:1fr 1fr; gap:40px; }
+  .footer-bottom{ flex-direction:column; gap:12px; text-align:center; }
+
+  .ba-slider{ height:380px; touch-action:pan-y; }
+  .ba-handle-btn{ width:48px; height:48px; }
+
+  .newsletter-form{ flex-direction:column; }
+
+  .back-to-top{ bottom:20px; right:20px; width:42px; height:42px; }
+
+  /* Comfortable tap targets on touch devices */
+  .nav-toggle{ width:32px; height:32px; justify-content:center; }
+  .footer-social a, .team-social a{ min-width:40px; min-height:40px; }
+  .blog-link, .faq-question{ min-height:44px; }
+}
+
+/* ---------- Mobile phones (≤480px) ---------- */
+@media (max-width:480px){
+  .eyebrow{ font-size:.66rem; }
+  .hero-title{ font-size:2.1rem; }
+  .hero-content{ padding:0 22px; }
+
+  .stats-grid{ grid-template-columns:1fr 1fr; gap:28px; }
+  .stat-number{ font-size:2rem; }
+
+  .about-image img{ height:320px; }
+  .about-image-caption{ position:static; margin-top:16px; flex-direction:row; justify-content:space-between; }
+
+  .service-card{ padding:38px 26px; }
+
+  .testimonial-card{ padding:34px 24px; }
+  .testimonial-card p{ font-size:1.15rem; }
+
+  .footer-grid{ grid-template-columns:1fr; }
+  .footer-legal{ flex-direction:column; gap:8px; }
+
+  .contact-form{ padding:24px; }
+
+  .ba-slider{ height:300px; }
+
+  .nav-logo-text{ font-size:.85rem; }
+}
